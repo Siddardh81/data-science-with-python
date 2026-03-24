@@ -1,0 +1,16 @@
+Name,Age,Salary,Department,City
+Alice,25.0,50000.0,HR,NY
+Bob,30.0,60000.0,IT,LA
+Charlie,,55000.0,IT,NY
+David,35.0,,Finance,LA
+Eva,28.0,52000.0,HR,NY
+Frank,40.0,58000.0,IT,LA
+Grace,22.0,49000.0,HR,NY
+Helen,29.0,61000.0,Finance,LA
+Ivy,,62000.0,IT,NY
+Jack,31.0,,HR,LA
+Alice,25.0,50000.0,HR,NY
+Bob,30.0,60000.0,IT,LA
+Charlie,,55000.0,IT,NY
+David,35.0,,Finance,LA
+Eva,28.0,52000.0,HR,NY
